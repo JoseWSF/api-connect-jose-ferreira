@@ -19,17 +19,17 @@ O projeto permite cadastrar, consultar, atualizar e excluir livros através de r
 
 ```text
 api-connect/
-├── controllers/
-│   └── livrosController.js
-├── database/
-│   ├── database.js
-│   └── livros.db
-├── routes/
-│   └── livros.js
-├── .gitignore
-├── index.js
-├── package.json
-├── package-lock.json
+── controllers/
+   └── livrosController.js
+── database/
+   ├── database.js
+   └── livros.db
+── routes/
+   └── livros.js
+── .gitignore
+── index.js
+── package.json
+── package-lock.json
 └── README.md
 ```
 
