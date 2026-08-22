@@ -23,14 +23,16 @@ api-connect/
    └── livrosController.js
 ── database/
    ├── database.js
+   ├── init.js
+   ├── seed.js
    └── livros.db
 ── routes/
-   └── livros.js
+    └── livros.js
 ── .gitignore
 ── index.js
 ── package.json
 ── package-lock.json
-└── README.md
+── README.md
 ```
 
 ## Como executar o projeto
@@ -38,7 +40,7 @@ api-connect/
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/JoseWSF/api-connect-jose-ferreira.git
 ```
 
 ### 2. Entrar na pasta do projeto
